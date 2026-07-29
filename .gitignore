@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+data/
+figures/
+modelos_exportados/
+spark-warehouse/
+metastore_db/
+derby.log
